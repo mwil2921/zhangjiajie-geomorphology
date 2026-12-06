@@ -68,7 +68,11 @@ The random seed is fixed at 42. Subsampling uses 100 seeded replicates per setti
 | `sensitivity_analysis/figures/` | Figures as PNG (300 dpi) and PDF |
 | `config/` | Tower configuration (`default.yaml`) and tower list (`towers.csv`) |
 
-## 6. Known issues
+## 6. Checking the results
+
+The results in `sensitivity_analysis/results/` were produced by this code from the original point clouds. To check them, run the analysis in a copy of the repository with the point clouds in place, then compare each CSV in the new `results/` folder with the committed copy. The baseline outputs (`baseline_measurements.csv` and `dataset_inventory.csv`) match exactly. The PNG figures are byte-identical to the committed versions.
+
+## 7. Known issues
 
 - The leave-one-tower-out check (median rule) fails in two of four folds (Q_T01 and Y_T01 held out, value selected 200). See section 6 of the report.
 - `sensitivity_analysis/results/rock_base_sensitivity.csv` uses the visual references. The original cloud-minimum values are in the column `reference_cloud_min_m`.
@@ -77,6 +81,6 @@ The random seed is fixed at 42. Subsampling uses 100 seeded replicates per setti
 - The vegetation filter is a manual clipping step. The excess-green rule is used only for rock-base detection. No all-points versus rock-only comparison has been done for the morphometry.
 - Accuracy has been checked against one visual reference only (J_T01). Stability of the measurements is not the same as accuracy.
 
-## 7. Licence
+## 8. Licence
 
 Code: MIT License, see `LICENSE`. The point clouds are not included in this repository.
