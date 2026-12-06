@@ -2,7 +2,7 @@
 
 Code for measuring vertical cross-sections of sandstone towers in Zhangjiajie UNESCO Global Geopark, China, from UAV-based photogrammetric point clouds. The code supports the chapter "3D Geospatial Approaches for Geoheritage Documentation and Analysis: A Case Study from Zhangjiajie UNESCO Global Geopark, China" (Chen, Williams and Li).
 
-- Code: this repository, at https://github.com/mwil2921/zhangjiajie-geomorphology. A Zenodo archive with a DOI will be added once it is issued.
+- Code: this repository, at https://github.com/mwil2921/zhangjiajie-geomorphology.
 - Supplementary Metashape processing reports: Zenodo, https://doi.org/10.5281/zenodo.24886903.
 - Point clouds (including the segmented tower models): available from the corresponding author on reasonable request.
 
