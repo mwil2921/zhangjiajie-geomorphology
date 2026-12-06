@@ -1,0 +1,55 @@
+# Analysis configuration for the Zhangjiajie tower morphometry.
+# Paths are relative to the project root. Originals in data/ are read-only.
+# Threshold values are set here; change them here, not in code.
+
+project:
+  name: Zhangjiajie_Geomorphology
+  crs: EPSG:32649            # WGS 84 / UTM zone 49N, metres
+  random_seed: 42
+  dpi_raster: 300
+
+inputs:
+  towers_table: config/towers.csv
+  input_manifest: input/input_manifest.csv
+  # Metrics exports use these column names (CloudCompare, 1 m radius).
+  metric_columns:
+    xyz: [X, Y, Z]
+    rgb: [R, G, B]
+    confidence: confidence
+  # Stored normal_x/y/z in the exports are the source-file fields, not the computed normals.
+  # They are excluded from analysis.
+  exclude_columns: [normal_x, normal_y, normal_z]
+
+geometry:
+  # Base and top come from config/towers.csv (cloud minimum and maximum, fallback rule).
+  # Heights are visible heights and are upper bounds where the base includes the canopy skirt.
+  height_definition: top_minus_base
+
+sections:
+  band_height_m: 2.0
+  sensitivity_band_heights_m: [1.0, 5.0]
+  min_points_per_band: 200
+  min_angular_coverage_deg: 180
+  hull: convex                       # alpha-shape only as a documented sensitivity
+  orientation_method: polygon_moments_min_rect   # polygon moments; PCA on hull vertices is unstable
+  elongation_unreliable_below: 1.2
+  duplicates: retain                 # de-duplication not applied
+
+subsample:
+  Q_T01:
+    fraction: 0.20
+    seed: 42
+    method: independent Bernoulli selection, numpy default_rng
+    file: data/segmented/Q_T01/Q_T01_facet_sub20_seed42.las
+    points_kept: 687064
+
+comparisons:
+  note: "Towers are compared at similar point density. Q_T01 uses the subsample for all metrics."
+  elevation_axis: actual_z            # normalised 0-1 as a secondary axis only
+
+outputs:
+  results: results
+  figures: figures
+  processed_clouds: processed_clouds
+  quality_control: quality_control
+  log_format: structured

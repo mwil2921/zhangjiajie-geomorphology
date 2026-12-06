@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Point clouds and raw data (on request; see README)
+data/
+*.las
+*.laz
+*.ply
+*.e57
+
+# Derived caches and run outputs that can be regenerated
+sensitivity_analysis/cache/
+
+# Large derived or intermediate files
+*.npz
+*.bin
+*.zip
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

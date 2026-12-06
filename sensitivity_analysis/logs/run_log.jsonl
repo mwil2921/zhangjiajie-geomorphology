@@ -1,0 +1,70 @@
+{"time": "2026-11-06T14:27:53", "event": "start", "command": "baseline", "python": "3.12.13", "numpy": "2.5.4", "pandas": "3.1.1"}
+{"time": "2026-11-06T14:27:53", "event": "cloud_loaded", "tower": "J_T01", "source": "data\\segmented\\J_T01\\J_T01.las", "points": 535224, "seconds": 0.18}
+{"time": "2026-11-06T14:27:53", "event": "cloud_loaded", "tower": "J_T02", "source": "data\\segmented\\J_T02\\J_T02.las", "points": 438885, "seconds": 0.06}
+{"time": "2026-11-06T14:27:53", "event": "cloud_loaded", "tower": "Q_T01", "source": "data\\segmented\\Q_T01\\Q_T01_facet_sub20_seed42.las", "points": 687064, "seconds": 0.15}
+{"time": "2026-11-06T14:27:53", "event": "cloud_loaded", "tower": "Y_T01", "source": "data\\segmented\\Y_T01\\Y_T01.las", "points": 499978, "seconds": 0.05}
+{"time": "2026-11-06T14:28:34", "event": "baseline_tower", "tower": "J_T01", "bands": 72, "representative": 5, "seconds": 40.25, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:29:02", "event": "baseline_tower", "tower": "J_T02", "bands": 58, "representative": 2, "seconds": 28.69, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:29:44", "event": "baseline_tower", "tower": "Q_T01", "bands": 102, "representative": 0, "seconds": 41.43, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:31:04", "event": "baseline_tower", "tower": "Y_T01", "bands": 45, "representative": 2, "seconds": 79.66, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:31:04", "event": "end", "command": "baseline"}
+{"time": "2026-11-06T14:32:31", "event": "start", "command": "baseline", "python": "3.12.13", "numpy": "2.5.4", "pandas": "3.1.1"}
+{"time": "2026-11-06T14:33:36", "event": "baseline_tower", "tower": "J_T01", "bands": 72, "representative": 23, "seconds": 64.98, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:34:28", "event": "baseline_tower", "tower": "J_T02", "bands": 58, "representative": 18, "seconds": 52.07, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:35:46", "event": "baseline_tower", "tower": "Q_T01", "bands": 102, "representative": 2, "seconds": 78.47, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:38:19", "event": "baseline_tower", "tower": "Y_T01", "bands": 45, "representative": 9, "seconds": 152.29, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:38:19", "event": "end", "command": "baseline"}
+{"time": "2026-11-06T14:40:24", "event": "start", "command": "baseline", "python": "3.12.13", "numpy": "2.5.4", "pandas": "3.1.1"}
+{"time": "2026-11-06T14:41:30", "event": "baseline_tower", "tower": "J_T01", "bands": 72, "representative": 23, "seconds": 65.37, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:42:22", "event": "baseline_tower", "tower": "J_T02", "bands": 58, "representative": 18, "seconds": 52.64, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:43:39", "event": "baseline_tower", "tower": "Q_T01", "bands": 102, "representative": 2, "seconds": 76.97, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:46:14", "event": "baseline_tower", "tower": "Y_T01", "bands": 45, "representative": 9, "seconds": 154.64, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-06T14:46:14", "event": "end", "command": "baseline"}
+{"time": "2026-11-06T14:47:35", "event": "sensitivity_start", "phases": ["thickness", "pointcount"]}
+{"time": "2026-11-06T15:07:55", "event": "phase_done", "phase": "band_thickness", "seconds": 1219.8}
+{"time": "2026-11-06T15:07:55", "event": "phase_done", "phase": "point_count_retention", "seconds": 0.0}
+{"time": "2026-11-06T15:08:15", "event": "phase_done", "phase": "subsampling", "seconds": 19.5}
+{"time": "2026-11-06T15:08:15", "event": "sensitivity_end", "phases": ["thickness", "pointcount"]}
+{"time": "2026-11-06T15:09:21", "event": "sensitivity_start", "phases": ["coverage", "azimuth", "rockbase", "crosstower"]}
+{"time": "2026-11-06T15:09:21", "event": "phase_done", "phase": "point_count_retention", "seconds": 0.0}
+{"time": "2026-11-06T15:09:40", "event": "phase_done", "phase": "subsampling", "seconds": 19.8}
+{"time": "2026-11-06T15:10:06", "event": "phase_done", "phase": "angular_coverage", "seconds": 25.3}
+{"time": "2026-11-06T15:10:06", "event": "phase_done", "phase": "azimuth_reliability", "seconds": 0.0}
+{"time": "2026-11-06T15:10:06", "event": "phase_done", "phase": "rock_base", "seconds": 0.6}
+{"time": "2026-11-06T15:10:06", "event": "phase_done", "phase": "cross_tower", "seconds": 0.0}
+{"time": "2026-11-06T15:10:06", "event": "phase_done", "phase": "leave_one_tower_out", "seconds": 0.0}
+{"time": "2026-11-06T15:10:06", "event": "sensitivity_end", "phases": ["coverage", "azimuth", "rockbase", "crosstower"]}
+{"time": "2026-11-09T10:37:06", "event": "sensitivity_start", "phases": ["crosstower"]}
+{"time": "2026-11-09T10:37:06", "event": "phase_done", "phase": "point_count_retention", "seconds": 0.0}
+{"time": "2026-11-09T10:37:30", "event": "phase_done", "phase": "subsampling", "seconds": 23.8}
+{"time": "2026-11-09T10:37:30", "event": "phase_done", "phase": "cross_tower", "seconds": 0.0}
+{"time": "2026-11-09T10:37:30", "event": "phase_done", "phase": "leave_one_tower_out", "seconds": 0.0}
+{"time": "2026-11-09T10:37:30", "event": "sensitivity_end", "phases": ["crosstower"]}
+{"time": "2026-11-09T10:44:03", "event": "start", "command": "baseline", "python": "3.12.13", "numpy": "2.5.4", "pandas": "3.1.1"}
+{"time": "2026-11-09T10:45:15", "event": "baseline_tower", "tower": "J_T01", "bands": 72, "representative": 23, "seconds": 72.3, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-09T10:46:08", "event": "baseline_tower", "tower": "J_T02", "bands": 58, "representative": 17, "seconds": 52.25, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-09T10:47:27", "event": "baseline_tower", "tower": "Q_T01", "bands": 102, "representative": 2, "seconds": 79.21, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-09T10:50:09", "event": "baseline_tower", "tower": "Y_T01", "bands": 45, "representative": 9, "seconds": 162.45, "params": {"band_thickness_m": 2.0, "min_points_per_band": 200, "min_angular_coverage_deg": 180, "elongation_threshold": 1.2, "consecutive_bands": 3}}
+{"time": "2026-11-09T10:50:09", "event": "end", "command": "baseline"}
+{"time": "2026-11-09T10:50:24", "event": "sensitivity_start", "phases": ["all"]}
+{"time": "2026-11-09T11:11:09", "event": "phase_done", "phase": "band_thickness", "seconds": 1244.8}
+{"time": "2026-11-09T11:11:09", "event": "phase_done", "phase": "point_count_retention", "seconds": 0.0}
+{"time": "2026-11-09T11:11:35", "event": "phase_done", "phase": "subsampling", "seconds": 25.4}
+{"time": "2026-11-09T11:12:08", "event": "phase_done", "phase": "angular_coverage", "seconds": 33.7}
+{"time": "2026-11-09T11:12:08", "event": "phase_done", "phase": "azimuth_reliability", "seconds": 0.0}
+{"time": "2026-11-09T11:12:09", "event": "phase_done", "phase": "rock_base", "seconds": 1.0}
+{"time": "2026-11-09T11:12:09", "event": "phase_done", "phase": "cross_tower", "seconds": 0.0}
+{"time": "2026-11-09T11:12:09", "event": "phase_done", "phase": "leave_one_tower_out", "seconds": 0.0}
+{"time": "2026-11-09T11:12:09", "event": "sensitivity_end", "phases": ["all"]}
+{"time": "2026-11-09T16:48:36", "event": "sensitivity_start", "phases": ["rockbase"]}
+{"time": "2026-11-09T16:48:37", "event": "phase_done", "phase": "rock_base", "seconds": 1.5}
+{"time": "2026-11-09T16:48:37", "event": "sensitivity_end", "phases": ["rockbase"]}
+{"time": "2026-11-09T16:48:41", "event": "sensitivity_start", "phases": ["crosstower"]}
+{"time": "2026-11-09T16:48:41", "event": "phase_done", "phase": "point_count_retention", "seconds": 0.0}
+{"time": "2026-11-09T16:49:07", "event": "phase_done", "phase": "subsampling", "seconds": 26.7}
+{"time": "2026-11-09T16:49:07", "event": "phase_done", "phase": "cross_tower", "seconds": 0.0}
+{"time": "2026-11-09T16:49:07", "event": "phase_done", "phase": "leave_one_tower_out", "seconds": 0.0}
+{"time": "2026-11-09T16:49:07", "event": "sensitivity_end", "phases": ["crosstower"]}
+{"time": "2026-11-09T16:50:25", "event": "sensitivity_start", "phases": ["rockbase"]}
+{"time": "2026-11-09T16:50:26", "event": "phase_done", "phase": "rock_base", "seconds": 0.9}
+{"time": "2026-11-09T16:50:26", "event": "sensitivity_end", "phases": ["rockbase"]}

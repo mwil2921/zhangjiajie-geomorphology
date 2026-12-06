@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated chapter and this software."
+title: "Zhangjiajie sandstone towers: vertical cross-section morphometry"
+type: software
+version: 1.0.0
+date-released: 2026-12-06
+authors:
+  - family-names: Williams
+    given-names: Mark A.
+    affiliation: University of Tasmania
+repository-code: "https://github.com/mwil2921/zhangjiajie-geomorphology"
+license: MIT
+keywords:
+  - geoheritage
+  - photogrammetry
+  - point cloud
+  - morphometry
+  - sandstone
+  - Zhangjiajie

@@ -1,0 +1,5 @@
+tower_id,site_id,site_name,cloud_file,crs,vertical_datum,base_elevation_m,top_elevation_m,visible_height_m,base_rule,base_contact_visible,coverage_class,vegetation_treatment,point_count_cloud,point_count_metrics,facet_count,notes
+J_T01,J,Jieshangrenjia,data/segmented/J_T01/J_T01.las,EPSG:32649,,807.65,949.22,141.57,cloud_minimum_fallback,unknown,full,manual_clip_as_practicable,535224,535224,7557,
+J_T02,J,Jieshangrenjia,data/segmented/J_T02/J_T02.las,EPSG:32649,,881.35,995.42,114.07,cloud_minimum_fallback,unknown,full,manual_clip_as_practicable,438885,438885,6292,
+Q_T01,Q,Qiankunzhu,data/segmented/Q_T01/Q_T01.las,EPSG:32649,,735.56,937.82,202.26,cloud_minimum_fallback,unknown,full,manual_clip_as_practicable,3435314,687064,9773,
+Y_T01,Y,Yuhuayuan,data/segmented/Y_T01/Y_T01.las,EPSG:32649,,937.33,1025.47,88.14,cloud_minimum_fallback,unknown,full,manual_clip_as_practicable,499978,499978,3451,
