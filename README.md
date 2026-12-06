@@ -70,7 +70,7 @@ The random seed is fixed at 42. Subsampling uses 100 seeded replicates per setti
 
 ## 6. Checking the results
 
-The results in `sensitivity_analysis/results/` were produced by this code from the original point clouds. To check them, run the analysis in a copy of the repository with the point clouds in place, then compare each CSV in the new `results/` folder with the committed copy. The baseline outputs (`baseline_measurements.csv` and `dataset_inventory.csv`) match exactly. The PNG figures are byte-identical to the committed versions.
+The committed outputs in `sensitivity_analysis/results/` are the results of this analysis. To check them, run the analysis in a copy of the repository with the point clouds in place, then compare each CSV in the new `results/` folder with the committed copy. The baseline outputs (`baseline_measurements.csv` and `dataset_inventory.csv`) match exactly. The PNG figures are byte-identical to the committed versions.
 
 ## 7. Known issues
 
